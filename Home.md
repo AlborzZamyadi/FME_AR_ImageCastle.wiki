@@ -14,7 +14,7 @@ I am a Geomatics/GIS enthusiast. One of the tools I frequently use is FME (Featu
 
 [You can watch the Image Castle Tribute to Heroes of COVID19 on YouTube](https://youtu.be/vt8FQBUGrrc)
 
-**This is not by an means a commercial or promotional product**. I have created this Repository to :
+**This is not by any means a commercial or promotional product**. I have created this Repository to :
 * Share the Image Castle FME AR file (imageCastle_1_20200428.fmear) with all so that they can run on it on their own phone using the Free [FME AR App](https://apps.apple.com/ca/app/fme-ar/id1298762717)
 * Share the Image Castle 3D Model I made (in DWG format) with all so that they can add their own features to it
   * If you are not an AutoCAD user, you can use any tool to create your 3D Model and the FME Workbench shared here would work as long as the geometric-semantic schema of Image Castle is respected, the DWG Reader of the FME Workbench is replaced with that of your format, and, if required, a basic Attribute Renaming is done (if your format uses specific generic names to carry the additional data on top of the geometries it carry)
