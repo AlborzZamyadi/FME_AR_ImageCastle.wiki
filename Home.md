@@ -12,6 +12,8 @@ This started as I wanted to make a tribute to the front-liners who have had our 
 
 I am a Geomatics/GIS enthusiast. One of the tools I frequently use is FME (Feature Manipulation Engine) by [Safe Software](https://www.safe.com). FME is a Royalty Software. However, the [FME AR App](https://apps.apple.com/ca/app/fme-ar/id1298762717) for Mobile Augmented Reality is freely available to everyone and pretty easy to install and use. So, I decided to design the Image Castle 3D Model in [AutoCAD](https://www.autodesk.ca/en/products/autocad/overview?plc=ACDIST&term=1-YEAR&support=ADVANCED&quantity=1) (using a Trial licence). Then, I had the 3D Model combined with a selection of Public Domain Images and exported the result to a FME AR file (*.FMEAR which is a package of *.OBJ files plus a setting *.JSON) by FME 2019 running on [Free Home Use License](https://www.safe.com/free-fme-licenses/home-use/).
 
+[You can watch the Image Castle Tribute to Heroes of COVID19 on YouTube](https://youtu.be/vt8FQBUGrrc)
+
 **This is not by an means a commercial or promotional product**. I have created this Repository to :
 * Share the Image Castle FME AR file (imageCastle_1_20200428.fmear) with all so that they can run on it on their own phone using the Free [FME AR App](https://apps.apple.com/ca/app/fme-ar/id1298762717)
 * Share the Image Castle 3D Model I made (in DWG format) with all so that they can add their own features to it
